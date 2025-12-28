@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pth
+financial_reasoning_outputs/
+financial_reasoning_improved-outputs/
+custom_outputs/
+custom_training/
